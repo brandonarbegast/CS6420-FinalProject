@@ -1,0 +1,10 @@
+Dinic vs Edmonds-Karp on the pixel graph of a synthetic image (4:3, 8 neighbours).
+Edmonds-Karp is stopped after 2 s per image.
+
+     size    nodes      arcs |   build ms |   Dinic ms  phases    paths    arc scans |       EK ms     paths     arc scans | EK/Dinic   same?
+    32x24      770      8258 |        2.7 |        0.3       4      626        46838 |         3.4       626        895443 |    12.5x     yes
+    48x36     1730     19236 |        2.6 |        0.4       3     1468        83663 |        20.3      1468       5753158 |    52.8x     yes
+    64x48     3074     34794 |        3.1 |        0.7       3     2715       153821 |        69.4      2715      19788383 |    95.8x     yes
+    96x72     6914     79740 |        4.5 |        1.6       3     6362       350367 |       382.2      6362     103899111 |   243.3x     yes
+   128x96    12290    143062 |        6.2 |        2.8       3    11441       629044 |      1179.9     11441     331910142 |   424.3x     yes
+  192x144    27650    324864 |       12.5 |        6.2       3    26271      1434605 |       >2 s     13384     507057072 |        -       -
